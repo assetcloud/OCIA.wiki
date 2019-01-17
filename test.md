@@ -3,8 +3,9 @@
 
 
 ## [资产云](http://www.assetcloud.org.cn/-7)
+
 ### [协同平台](http://www.assetcloud.org.cn/-1)   |  [应用平台](http://www.assetcloud.org.cn/-2) |   [创新平台](http://www.assetcloud.org.cn/-3)  |    [共享平台](http://www.assetcloud.org.cn/-4)
-***
+
 #### **开放**  _协同_  创新  共建  共享  共赢
 #### 使命和愿景
 > 资产云开放协同创新中心是为加强国有资产管理，发挥其在财政管理中的基础性作用，支撑政府资产管理的创新需求而发起成立的开放型非营利公共组织。中心负责搭建开放协同创新平台，加速“资产云”落地示范以及推广。
