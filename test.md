@@ -1,5 +1,5 @@
-<p align="center"><http://www.assetcloud.org.cn/html/res/static/img/logo.png></p>
-<p align="center"><## [资产云开放协同创新中心](http://www.assetcloud.org.cn)></p>
+
+## [资产云开放协同创新中心](http://www.assetcloud.org.cn)
 
 
 ## [资产云](http://www.assetcloud.org.cn/-7)
